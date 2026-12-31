@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.local
+
+# The live server's Apache config (certificate paths): kept here for reference, not in git.
+httpd-vhosts.conf
