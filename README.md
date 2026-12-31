@@ -38,5 +38,7 @@ The dev server forwards `/three-api/xme-user-management` to `/api/xme-user-manag
 `npm ci` and `npm run build` put static files in `dist/`. Apache serves them at
 `https://xme.com.my/xme-account/`: `httpd-vhosts.conf` in this folder has the lines (an `Alias` to
 `C:/Projects/xme-account/dist/`).
-The API is reached through the site's existing `/three-api/` rule, which forwards to the backend's
-`/api/` on port 4000. The backend's `UM_PUBLIC_URL` defaults to this address, so invite links open here.
+Online, the API is the backend behind react.nts.nl: xme.com.my's Apache forwards
+`/three-api/xme-user-management/` to `https://react.nts.nl/three-api/xme-user-management/` (also in
+`httpd-vhosts.conf`). The browser only talks to xme.com.my, so the sign-in cookie works, Safari included.
+That backend's `UM_PUBLIC_URL` defaults to this address, so invite links open here.
